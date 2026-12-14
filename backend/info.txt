@@ -15,16 +15,16 @@ Why Next.js + FastAPI: [Next.js to learn a modern React framework; FastAPI becau
 
 ### themeDex
 
-- What: paste a GitHub repo URL of a Linux theme/dotfiles project, get a beginner-friendly step-by-step install guide
-- How: FastAPI analyzer reads the repo's README and install scripts via GitHub API, so the LLM works from real repo data instead of guessing
-- Backend: Express orchestrates analyzer and Groq LLM, central error handling
-- Output: Markdown guide rendered in React
-- Stack: React, Express, FastAPI, Groq
-- Status: in progress
-- Why: help beginners understand theme/dotfiles repos and install them with easy steps
-- Hardest part: giving the LLM the actual README and script content so it wouldn't hallucinate
-- GitHub: github.com/ItsChaitanyaG/themeDex
-- Live: [Not deployed yet]
+- What: Paste a GitHub repository URL of a Linux theme or dotfiles project to generate a beginner-friendly, step-by-step installation guide.
+- How: A Node.js analyzer uses the GitHub API to retrieve the repository's README and referenced installation scripts, providing actual repository data to the LLM instead of relying on assumptions.
+- Backend: Express.js handles repository analysis, coordinates the Groq LLM API, and manages errors centrally.
+- Output: Beginner-friendly Markdown installation guide rendered in React.
+- Stack: React, Node.js, Express.js, MongoDB, Mongoose, Groq API.
+- Status: In progress.
+- Why: Help beginners understand Linux theme and dotfiles repositories and install them through easy-to-follow instructions.
+- Hardest part: Providing the LLM with actual README and installation-script content to reduce hallucinations and generate accurate, repository-specific instructions.
+- GitHub: https://github.com/ItsChaitanyaG/themeDex
+- Live: Not deployed yet
 
 ### NeoBank (MCA capstone)
 
